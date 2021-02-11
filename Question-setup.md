@@ -15,7 +15,7 @@ Type the following into your questions.txt file:
 
 - Repeat 5 times for 5 categories
 - Do not leave blank lines!
-- See example question.txt under Releases > Version 3 > Assets
+- Example [here](https://github.com/JaguarPlugins/Jeopardy/releases/download/v3.0/questions.txt)
 
 ## Images
 There are 2 ways to add an image to a question (replace [image]):
