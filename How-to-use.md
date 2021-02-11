@@ -3,7 +3,7 @@
 2. They have until the timer (at the bottom) runs out to answer the question. Other teams can 'steal' if they think they know the answer
 3. When they answer the question, click to reveal the answer
 4. Adjust scores like so:
-
+![](https://github.com/JaguarPlugins/Jeopardy/blob/master/explain.jpg)
 
 ## Controls
 A - Adjust scores/go back to the menu from adjusting score page
