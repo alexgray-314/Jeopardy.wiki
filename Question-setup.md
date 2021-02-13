@@ -21,5 +21,3 @@ Type the following into your questions.txt file:
 There are 2 ways to add an image to a question (replace [image]):
 - URL to image online (e.g. `https://upload.wikimedia.org/wikipedia/en/thumb/9/9a/Flag_of_Spain.svg/1200px-Flag_of_Spain.svg.png`)
 - Save image to the same location as a .jar file and write the name of the file (inc. file extension)
-
-Double-check images have worked before playing as some file types (such as .gif) don't work!
