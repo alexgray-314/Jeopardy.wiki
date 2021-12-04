@@ -1,0 +1,1 @@
+To set the team names, simply edit the file "teams.txt", putting each team name on a different line, ensuring not to leave any blank lines.
